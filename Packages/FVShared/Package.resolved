@@ -1,0 +1,15 @@
+{
+  "originHash" : "0175146aeaeff4d26f06c4d1dfc22caaf3fe254de076f4c28164a6531d9b83c7",
+  "pins" : [
+    {
+      "identity" : "ilspatial",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ratafani/ILSpatial",
+      "state" : {
+        "branch" : "main",
+        "revision" : "38aa39cedc575bb7c435a3aa2123690b8b6ad3bc"
+      }
+    }
+  ],
+  "version" : 3
+}

@@ -1,0 +1,52 @@
+name: FlappyVision
+options:
+  bundleIdPrefix: com.flappyvision
+  deploymentTarget:
+    visionOS: 2.0
+
+packages:
+  ILSpatial:
+    url: https://github.com/ratafani/ILSpatial
+    branch: main
+  FlappyRealityAssets:
+    path: Packages/FlappyRealityAssets
+  FVShared:
+    path: Packages/FVShared
+
+targets:
+  FlappyVisionApp:
+    type: application
+    platform: visionOS
+    sources:
+      - FlappyVisionApp/Sources
+    dependencies:
+      - package: FVShared
+        product: FVUI
+      - package: FVShared
+        product: FVSimulation
+      - package: FVShared
+        product: FVCore
+      - package: FVShared
+        product: FVData
+      - package: FVShared
+        product: FVDomain
+      - package: ILSpatial
+        product: ILSFoundation
+      - package: ILSpatial
+        product: ILSEngine
+      - package: ILSpatial
+        product: ILSHandTracking
+      - package: FlappyRealityAssets
+        product: FlappyRealityAssets
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        CURRENT_PROJECT_VERSION: 1
+        MARKETING_VERSION: 1.0
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UIApplicationSupportsMultipleScenes: YES
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+        INFOPLIST_KEY_NSHandsTrackingUsageDescription: "This app requires hand tracking for gesture controls."
